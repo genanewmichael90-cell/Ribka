@@ -1,0 +1,6 @@
+{
+  "name": "To Ribka",
+  "description": "An elegant, emotional, premium tribute website dedicated to Ribka, with a glassy romantic aesthetic, floating sparkles, a special letter, and active memories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
